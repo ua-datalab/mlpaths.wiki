@@ -1,4 +1,4 @@
-## Working with Numeric and Categorical Data
+
 
 ### Learning Objective
 
